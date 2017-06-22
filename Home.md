@@ -1,4 +1,4 @@
-`# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """
 Created on Sat May 27 17:15:47 2017
 
@@ -253,4 +253,3 @@ if algorithm=="ast" and board:
 print("Done. Please look at output file")
     
 
-`
